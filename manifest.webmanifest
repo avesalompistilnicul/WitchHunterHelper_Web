@@ -1,0 +1,14 @@
+{
+  "name": "Witch Hunter · Hunter's Companion",
+  "short_name": "Witch Hunter",
+  "description": "Setup checklist, turn tracker, rules reminder and win/loss stats for Witch Hunter.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#060C10",
+  "theme_color": "#0E2029",
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
